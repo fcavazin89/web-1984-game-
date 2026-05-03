@@ -1,0 +1,8 @@
+{
+  "name": "Copy Remix: WEB 1984: Web3 Westland - TFC",
+  "description": "Um RPG de mesa interativo inspirado em Stranger Things e no ecossistema Web3, onde você enfrenta os perigos da centralização no Capítulo 6: O Paradoxo do Consenso.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
